@@ -13,7 +13,7 @@ for j = 1:size(W, 2)
     v = v - Q*(Q'*v);
     v = v - Q*(Q'*v);
     if norm(v) > 1e-8 * nv
-        Q = [Q, v / norm(v)]; %#ok<AGROW>
+        Q = [Q, v / norm(v)];
     end
 end
 end
